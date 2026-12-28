@@ -1,73 +1,67 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Personal Profile</title>
-
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditi Kumari</title>
+    <link rel="stylesheet"  href="style.css">
 </head>
-
 <body>
+    
+     <header>
+      <h1>Aditi Kumari</h1>
+      <p>First year B.Tech Student</p>
+      <p>I am learning HTML and CSS.</p>
+     </header>
+     
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-    <!-- Header -->
-    <header>
-        <h1>My Personal Profile</h1>
-        <p>Welcome to my website</p>
-    </header>
-
-    <!-- Navigation -->
-    <nav>
-        <a href="#about">About Me</a>
-        <a href="#education">Education</a>
-        <a href="#skills">My Skills</a>
-    </nav>
-
-    <!-- Main Content -->
-    <main>
-
-        <!-- About Me -->
-        <section id="about">
+       <main>
+        <div id="about">
             <h2>About Me</h2>
+            <img src="./PM.jpeg" alt="My Profile Image">
+            <p>Hello! I am Aditi Kumari, a first-year B.Tech student.
+                I enjoy learning how websites are made,and i am currently learning the basics of html and css.
+            In my free time ,I like painting  and doing  henna art. </p>
+        
+            </div> 
+            <div id="skills">
+                <h2>My Skills</h2>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Problem Solving</li>
 
-            <img src="image/PM.jpeg"
-                 alt="My profile picture"
-                 width="150">
+                </ul>
+            </div>
+            <div id="contact">
+                <h2>Contact Me</h2>
+                <form>
+                    <label>Your Name:</label>
+                    <input type="text" placeholder="Enter your name">
+                    <label>Email:</label>
+                    <input type="email" placeholder="Enter your email">
+                    <label>Age:</label>
+                    <input type="number" placeholder="Enter your age">
+                    <label>Message:</label>
+                    <input type="text" placeholder="Write your message">
+                    <input type="submit" value="Submit">
+                </form>
+            </div>
+        
+                 
 
-            <p>
-                 My name is Aditi.
-                I am a student learning HTML and CSS.
-                I enjoy learning new things and technology.
-            </p>
-        </section>
-
-        <!-- Education -->
-        <section id="education">
-            <h2>My Education</h2>
-
-            <p>
-                I am currently pursuing my studies.
-                I am interested in learning web development.
-            </p>
-        </section>
-
-        <!-- Skills -->
-        <section id="skills">
-            <h2>My Skills</h2>
-
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Communication</li>
-                <li>Basic Computer Knowledge</li>
-            </ul>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>Created by Aditi | 2026</p>
-    </footer>
-
+       </main>
+       <footer>
+        <p>
+            &copy; 2026 Aditi Kumari.Made with HTML and CSS.
+        </p>
+       </footer>
+     
+    
 </body>
 </html>

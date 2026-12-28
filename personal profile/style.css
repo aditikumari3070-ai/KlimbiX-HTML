@@ -1,76 +1,68 @@
-
-/* BODY */
-body {
-    background-color: #F7F2FF;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    color: #40334D;
+body{
+    background-color:#fff0f5;
+    font-family: Arial,sans-serif;
+    margin:0;
+    padding:0;
 }
 
-/* HEADER */
-header {
-    background-color: #6546A5;
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-/* NAVIGATION */
-nav {
-    background-color: #F5DDF0;
-    text-align: center;
-    padding: 18px;
-}
-
-nav a {
-    color: #75449B;
-    text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
-}
-
-/* MAIN CONTENT */
-main {
-    margin: 25px;
-}
-
-/* SECTIONS */
-section {
-    background-color: white;
+header{
+    background-color:#8e44ad;
+    color:white;
+    text-align: centre;
     padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 15px;
-    box-shadow: 0 3px 10px #D9CBEA;
 }
-
-/* ABOUT SECTION */
-#about {
-    text-align: center;
-    background-color: #FFFFFF;
+nav{
+    background-color:#ff69b4;
+    text-align:centre;
+    padding:15px;
 }
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
 
-/* EDUCATION SECTION */
-#education {
-    background-color: #FFE5EE;
 }
+main{
+    margin:20px;
 
-/* SKILLS SECTION */
-#skills {
-    background-color: #DDF3FF;
 }
+div{
+    background-color:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
 
-/* IMAGE */
-img {
-    width:200px;
-    height:200px;
+}
+h2{
+    color:#8e44ad;
+}
+#about img{
+    display:block;
+    width:150px;
+    height:150px;
     border-radius:50%;
     object-fit:cover;
-}
 
-/* FOOTER */
-footer {
-    background-color: #6546A5;
-    color: white;
-    text-align: center;
-    padding: 18px;
+}
+li{
+    padding:5px;
+
+}
+input{
+    display:block;
+    margin:10px;
+    padding:10px;
+
+}
+input[type=submit]{
+    background-color:#ff69b4;
+    color:white;
+    border:none;
+    padding:10px 20px;
+}
+footer{
+    background-color:#8e44ad;
+    color:white;
+    text-align:centre;
+    padding:20px;
 }
