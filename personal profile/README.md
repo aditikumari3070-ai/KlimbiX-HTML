@@ -21,6 +21,10 @@ This is my first personal profile website created using HTML and CSS. It introdu
 
 ![My Personal Profile](website.png)
 
+💠Reflection
+
+when we type URL in the browser , the browser first finds the server where the website is stored. The browser sends a request to the server to get the webpage. The server sends back the website files , such as HTML and CSS. The browser reads these files and displays the webpage on the screen. Finally , we can see and interact with the website. 
+
 
 📚What I learned
 
